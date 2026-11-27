@@ -1,0 +1,6 @@
+always no model 0.966
+train income + balance 0.97288889
+train +student 0.97266667
+
+bal test 0.979
+student test 0.978
